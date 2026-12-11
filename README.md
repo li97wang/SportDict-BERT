@@ -6,7 +6,7 @@ Lexicon, annotation guideline and code of the paper cited below.
 
 | Path | Content |
 |---|---|
-| `lexicon/SportDict.csv` | sports sentiment lexicon, 30,545 entries |
+| `lexicon/SportDict.csv` | sports sentiment lexicon, 30,544 entries |
 | `annotation_guideline.md` | annotation guideline (Chinese) |
 | `reproduce.py` | recomputes the results from the saved outputs of the three paths |
 | `requirements.txt` | package versions |
@@ -31,7 +31,7 @@ pip install -r requirements.txt --extra-index-url https://download.pytorch.org/w
 python reproduce.py
 ```
 
-The script prints Tables 1 to 5, S5 and S11(a); the external baselines of Table 1 are not recomputed.
+Tested with Python 3.12 on a CPU; ten to fifteen minutes. The script prints Tables 1 to 5, S5 and S11(a); the external baselines of Table 1 are not recomputed.
 
 ## Other materials
 
